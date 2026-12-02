@@ -29,12 +29,19 @@
   .menu{display:none;background:none;border:1px solid var(--line);border-radius:4px;padding:6px 10px;font:inherit;cursor:pointer}
 
   /* intro */
-  .intro{background:var(--bg);padding:72px 0;border-top:0}
-  .intro .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}
-  .intro h1{font-size:34px;margin-bottom:16px}
-  .intro p{font-size:17.5px;max-width:560px}
-  .intro .photo img{width:100%;border-radius:6px;display:block}
+  .intro{position:relative;overflow:hidden;background:linear-gradient(135deg,#123a57 0%,#1f5f84 100%);padding:88px 0;border-top:0;color:#dbe7ef}
+  .intro .motif{position:absolute;right:-60px;top:50%;transform:translateY(-50%);width:460px;height:460px;opacity:.13;pointer-events:none}
+  .intro .wrap{position:relative;display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}
+  .intro h1{font-size:36px;margin-bottom:16px;color:#fff}
+  .intro p{font-size:18px;max-width:580px}
+  .intro .markets{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+  .intro .markets span{font-size:14px;padding:5px 12px;border:1px solid rgba(255,255,255,.35);border-radius:3px;color:#fff}
+  .intro .photo img{width:100%;border-radius:4px;display:block;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
   .intro.nophoto .wrap{grid-template-columns:1fr}
+  .alt{background:var(--bg)}
+  .figure img{width:100%;border-radius:4px;display:block;margin-bottom:8px}
+  h2{position:relative;padding-top:14px}
+  h2::before{content:"";position:absolute;top:0;left:0;width:40px;height:3px;background:var(--blue)}
 
   /* about */
   .cols{display:grid;grid-template-columns:1fr 1fr;gap:48px}
@@ -102,10 +109,12 @@
 
 <main>
 <section class="intro" id="intro">
+  <svg class="motif" viewBox="0 0 100 100" fill="none" aria-hidden="true"><path d="M50 4l40 23v46L50 96 10 73V27z" stroke="#fff" stroke-width="1.2"/><path d="M50 22l24.2 14v28L50 78 25.8 64V36z" stroke="#fff" stroke-width="1.2"/><path d="M50 38l10.4 6v12L50 62l-10.4-6V44z" fill="#fff"/><path d="M50 4v18M90 27L74.2 36M90 73L74.2 64M50 96V78M10 73l15.8-9M10 27l15.8 9" stroke="#fff" stroke-width="1.2"/></svg>
   <div class="wrap">
     <div>
       <h1>SGS Pharma Magyarország Kft.</h1>
       <p>We are a European pharmaceutical company based in Budapest, with a small, focused portfolio of injectable generic medicines for hospital use. Our products are authorised in the United Kingdom, Germany, Norway and Hungary.</p>
+      <div class="markets"><span>United Kingdom</span><span>Germany</span><span>Norway</span><span>Hungary</span></div>
     </div>
     <div class="photo"><img src="lab.jpg" alt="SGS Pharma laboratory in Budapest" onerror="this.closest('.intro').classList.add('nophoto');this.parentNode.remove()"></div>
   </div>
@@ -116,6 +125,7 @@
     <h2>About us</h2>
     <div class="cols">
       <div>
+        <div class="figure"><img src="about.jpg" alt="" onerror="this.parentNode.remove()"></div>
         <p>Our expertise lies in developing generic medicines, built on many years of experience in process development, synthesis and fermentation technology.</p>
         <p>We work with universities and research institutions, and bring their research and academic expertise into our development work.</p>
       </div>
@@ -127,7 +137,7 @@
   </div>
 </section>
 
-<section id="products">
+<section id="products" class="alt">
   <div class="wrap">
     <h2>Products</h2>
     <p>Select a country to see our authorised products and the approved product information.</p>
@@ -142,6 +152,7 @@
     <h2>Quality</h2>
     <div class="cols">
       <div>
+        <div class="figure"><img src="quality.jpg" alt="" onerror="this.parentNode.remove()"></div>
         <p>Product quality and patient safety come first in everything we do. Our medicines are manufactured and released in accordance with EU Good Manufacturing Practice (GMP) and the conditions of their marketing authorisations, and are stored and distributed in line with Good Distribution Practice (GDP). Every batch is certified by a Qualified Person before it is released to the market.</p>
       </div>
       <div>
@@ -151,7 +162,7 @@
   </div>
 </section>
 
-<section id="contact">
+<section id="contact" class="alt">
   <div class="wrap">
     <h2>Contact</h2>
     <p>E-mail: <a href="mailto:sg@sgslab.eu">sg@sgslab.eu</a> &nbsp;·&nbsp; Phone: <a href="tel:+36705901807">+36 70 590 1807</a>, <a href="tel:+4915112480646">+49 1511 248 0646</a></p>
