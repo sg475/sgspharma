@@ -33,10 +33,17 @@
   th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
   th{background:var(--bg);color:var(--ink);font-weight:600}
   .note{background:var(--bg);border-left:3px solid var(--blue);padding:12px 16px;margin:12px 0}
-  footer{background:var(--navy);color:#c4d3de;font-size:14px;padding:26px 0}
-  footer .wrap{max-width:1100px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
-  footer a{color:#fff;text-decoration:none;margin-left:20px}
-  footer nav a:first-child{margin-left:0}
+  footer{background:linear-gradient(120deg,#123a57 0%,#1f6c94 70%,#1d8b88 100%);color:#c9dbe5;font-size:14px;padding:48px 0 22px}
+  footer .wrap{max-width:1100px}
+  .fcols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.2)}
+  .fbrand{color:#fff;font-weight:600;font-size:18px;display:flex;align-items:center;gap:10px;margin-bottom:10px}
+  footer h4{color:#fff;font-size:15px;margin-bottom:10px}
+  footer ul{list-style:none;margin:0}
+  footer li{margin:6px 0}
+  footer a{color:#e3eef4;text-decoration:none}
+  footer a:hover{color:#fff;text-decoration:underline}
+  .fbottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding-top:18px;font-size:13px;color:#b9cfdb}
+  @media (max-width:760px){.fcols{grid-template-columns:1fr}}
   @media (max-width:640px){nav.toc ol{columns:1}table,thead,tbody,tr,th,td{display:block}thead{display:none}td{border:0;padding:3px 0}tr{border-bottom:1px solid var(--line);padding:8px 0}}
 </style>
 </head>
@@ -178,8 +185,21 @@
 
 <footer>
   <div class="wrap">
-    <div>© <span id="yr">2026</span> SGS Pharma Magyarország Kft.</div>
-    <nav><a href="privacy.html">Privacy notice</a><a href="https://atomicectd.com/" target="_blank" rel="noopener">Atomic.eCTD</a></nav>
+    <div class="fcols">
+      <div>
+        <div class="fbrand"><svg width="26" height="26" viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M20 3l14.7 8.5v17L20 37 5.3 28.5v-17L20 3z" stroke="#fff" stroke-width="2.4"/><path d="M20 12l6.9 4v8L20 28l-6.9-4v-8z" fill="#fff"/></svg>SGS Pharma</div>
+        <p>SGS Pharma Magyarország Kft.<br>Honvéd utca 8, 1. em. 2<br>1054 Budapest, Hungary</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul><li><a href="index.html#about">About us</a></li><li><a href="index.html#products">Products</a></li><li><a href="index.html#quality">Quality</a></li><li><a href="https://atomicectd.com/" target="_blank" rel="noopener">Atomic.eCTD</a></li></ul>
+      </div>
+      <div>
+        <h4>Get in touch</h4>
+        <ul><li><a href="index.html#contact">Contact</a></li><li><a href="side-effects.html">Report a side effect</a></li><li><a href="privacy.html">Privacy notice</a></li></ul>
+      </div>
+    </div>
+    <div class="fbottom"><div>© <span id="yr">2026</span> SGS Pharma Magyarország Kft. All rights reserved.</div><div>This website is intended for an audience in the European Union and the United Kingdom.</div></div>
   </div>
 </footer>
 <script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
