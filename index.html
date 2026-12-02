@@ -88,6 +88,13 @@
   .exp{display:grid;grid-template-columns:200px 1fr;gap:36px;align-items:start;border-top:1px solid var(--line);padding-top:32px}
   .exp .num{font-size:64px;font-weight:600;line-height:1;color:var(--navy)}
   .exp .num small{display:block;font-size:15px;font-weight:500;color:var(--muted);margin-top:8px}
+  .routes{display:grid;grid-template-columns:1fr 1.5fr;gap:20px;margin:0 0 36px}
+  .route{border-radius:6px;padding:24px 26px;background:#fff;border:1px solid var(--line)}
+  .route.inh{background:linear-gradient(120deg,#123a57 0%,#1f6c94 60%,#1d8b88 100%);border:0;color:#eaf2f6}
+  .route.inh h3{color:#fff}
+  .route .tag{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--blue);margin-bottom:6px}
+  .route.inh .tag{color:#bfe3e0}
+  .route p{font-size:15px;margin:0 0 10px}
   .support{font-size:15px;color:var(--muted);margin-top:28px}
 
   /* contact */
@@ -107,7 +114,7 @@
   .fbottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding-top:18px;font-size:13px;color:#b9cfdb}
 
   @media (max-width:860px){
-    .intro .wrap,.cols,.addr,.cards,.fcols,.ta-grid,.exp{grid-template-columns:1fr}
+    .intro .wrap,.cols,.addr,.cards,.fcols,.ta-grid,.exp,.routes{grid-template-columns:1fr}
     .intro h1{font-size:30px}
     .top nav{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;gap:0;padding:8px 24px}
     .top nav.open{display:flex}
@@ -169,7 +176,7 @@
     <div class="cols">
       <div>
         <div class="figure"><img src="about.jpg" alt="" onerror="this.parentNode.remove()"></div>
-        <p>Our expertise lies in developing generic medicines, built on many years of experience in process development, synthesis and fermentation technology.</p>
+        <p>Our expertise lies in developing generic medicines, built on many years of experience in process development, synthesis and fermentation technology, and in inhalation technology for medicines delivered directly to the lungs.</p>
         <p>We work with universities and research institutions, and bring their research and academic expertise into our development work.</p>
       </div>
       <div>
@@ -183,12 +190,17 @@
 <section id="therapeutic-areas" class="alt">
   <div class="wrap">
     <h2>Therapeutic areas</h2>
-    <p class="ta-lead">Anti-infectives are at the heart of what we do. Our portfolio is built around hospital medicines used to treat serious bacterial and fungal infections, often in intensive care, where the right therapy given at the right time can save lives.</p>
+    <p class="ta-lead">Anti-infectives are at the heart of what we do. Our portfolio is built around hospital medicines used to treat serious bacterial and fungal infections, often in intensive care, where the right therapy given at the right time can save lives. Our medicines are given intravenously or by inhalation.</p>
     <div class="ta-grid">
       <div class="ta"><h3>Glycopeptide antibiotics</h3><div class="mol">Vancomycin, teicoplanin</div><p>Cornerstones of hospital treatment for serious Gram-positive infections, including those caused by resistant staphylococci.</p></div>
       <div class="ta"><h3>Polymyxins</h3><div class="mol">Colistimethate sodium</div><p>A last-line option against multidrug-resistant Gram-negative bacteria, available for injection or infusion and for inhalation.</p></div>
       <div class="ta"><h3>Antifungals</h3><div class="mol">Caspofungin</div><p>An echinocandin for invasive fungal infections in critically ill and immunocompromised patients.</p></div>
       <div class="ta"><h3>Beta-lactam antibiotics</h3><div class="mol">Ampicillin</div><p>A broad-spectrum penicillin that remains an essential part of hospital antibiotic therapy.</p></div>
+    </div>
+    <h3>Intravenous and inhaled therapy</h3>
+    <div class="routes">
+      <div class="route"><div class="tag">Intravenous</div><h3>Injection and infusion</h3><p>Powders for injection and infusion and ready-to-use solutions for rapid, reliable systemic therapy in hospital, from the emergency department to intensive care.</p></div>
+      <div class="route inh"><div class="tag">Our field of expertise</div><h3>Inhalation</h3><p>Inhalation technology is one of our core strengths. Delivering an anti-infective directly to the lungs achieves high concentrations at the site of infection while keeping exposure of the rest of the body low.</p><p>Our nebuliser products, such as colistimethate sodium, are used in the long-term management of chronic lung infections, for example in patients with cystic fibrosis. Inhaled anti-infectives are a central part of our portfolio and of our development work.</p></div>
     </div>
     <div class="exp">
       <div class="num">20+<small>years of experience with anti-infectives</small></div>
