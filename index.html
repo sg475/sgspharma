@@ -58,13 +58,10 @@
   .quality li{margin-bottom:6px}
 
   /* contact */
-  .addr{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:8px 0 32px}
+  .addr{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:8px 0 28px}
   .addr address{font-style:normal;line-height:1.7}
   .addr strong{color:var(--ink)}
-  .pv{background:var(--bg);border-left:3px solid #b5502f;padding:22px 24px;margin-top:8px}
-  .pv h3{margin-bottom:8px}
-  .pv dl{display:grid;grid-template-columns:140px 1fr;gap:6px 16px;margin-top:12px}
-  .pv dt{color:var(--muted)}
+  .pvlink a{font-weight:600}
 
   footer{background:var(--navy);color:#c4d3de;font-size:14px;padding:26px 0}
   footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
@@ -82,7 +79,6 @@
     thead{display:none}
     tr{border-bottom:1px solid var(--line);padding:10px 0}
     td{border:0;padding:2px 0}
-    .pv dl{grid-template-columns:1fr}
   }
 </style>
 </head>
@@ -137,7 +133,7 @@
     <p>Select a country to see our authorised products and the approved product information.</p>
     <div class="tabs" role="tablist"><button type="button" data-m="uk" class=on>United Kingdom</button><button type="button" data-m="de">Germany</button><button type="button" data-m="no">Norway</button><button type="button" data-m="hu">Hungary</button></div>
     <div class="market" id="m-uk"><h3>United Kingdom</h3><table><thead><tr><th>Product</th><th>Pharmaceutical form</th><th>Pack sizes</th><th>Product information</th></tr></thead><tbody><tr><td>Vancomycin 500 mg</td><td>Powder for solution for injection / oral use</td><td>1, 10</td><td><a href="https://drive.google.com/file/d/1TfM9UY03cQNBCQdmgXzhetFoAQc77yF1/view" target="_blank" rel="noopener">SmPC</a> · <a href="https://drive.google.com/file/d/1Tdv7DBCnc_JDCoVvqrsKQjzBqCIr9u0s/view" target="_blank" rel="noopener">PIL</a></td></tr><tr><td>Vancomycin 1000 mg</td><td>Powder for solution for injection / oral use</td><td>1, 10</td><td><a href="https://drive.google.com/file/d/1TfM9UY03cQNBCQdmgXzhetFoAQc77yF1/view" target="_blank" rel="noopener">SmPC</a> · <a href="https://drive.google.com/file/d/1Tdv7DBCnc_JDCoVvqrsKQjzBqCIr9u0s/view" target="_blank" rel="noopener">PIL</a></td></tr><tr><td>Teicoplanin 200 mg</td><td>Powder for solution for injection/infusion or oral solution</td><td>1, 10</td><td><a href="https://drive.google.com/file/d/1wLbCQ9F6B05seo6rcjTHHBdw8EYZMHoV/view" target="_blank" rel="noopener">SmPC</a> · <a href="https://drive.google.com/file/d/1iu58vBj1Y2vT8USUoO50f6BE2orFEwnh/view" target="_blank" rel="noopener">PIL</a></td></tr><tr><td>Teicoplanin 400 mg</td><td>Powder for solution for injection/infusion or oral solution</td><td>1, 10</td><td><a href="https://drive.google.com/file/d/17vwRoh7gKz6NzUtTujAMiGE8bfggg04n/view" target="_blank" rel="noopener">SmPC</a> · <a href="https://drive.google.com/file/d/1iu58vBj1Y2vT8USUoO50f6BE2orFEwnh/view" target="_blank" rel="noopener">PIL</a></td></tr><tr><td>Colistimethate sodium 1 million IU</td><td>Powder for solution for injection/infusion</td><td>1, 10</td><td><a href="https://drive.google.com/file/d/1xIeXJB0wsdo9FuMzlkL3qrApf74SMPLe/view" target="_blank" rel="noopener">SmPC</a> · <a href="https://drive.google.com/file/d/1LW5YKgBltlt_xLVb1EyF8tyNmhSbgJ19/view" target="_blank" rel="noopener">PIL</a></td></tr><tr><td>Colistimethate sodium 2 million IU</td><td>Powder for solution for injection/infusion</td><td>1, 10</td><td><a href="https://drive.google.com/file/d/1xLbi2BcAl2U5xJNW7uW5ezw8jP7tg1_5/view" target="_blank" rel="noopener">SmPC</a> · <a href="https://drive.google.com/file/d/1LW5YKgBltlt_xLVb1EyF8tyNmhSbgJ19/view" target="_blank" rel="noopener">PIL</a></td></tr><tr><td>Colistimethate sodium 1 million IU</td><td>Powder for nebuliser solution</td><td>1, 10, 30</td><td><a href="https://drive.google.com/file/d/1rMhjdLleVS-nPCGTSPmBDhTEmHiQrnln/view" target="_blank" rel="noopener">SmPC</a> · <a href="https://drive.google.com/file/d/124u5x0rD11S76v3snyIdcDoy3uSL5EQF/view" target="_blank" rel="noopener">PIL</a></td></tr><tr><td>Colistimethate sodium 2 million IU</td><td>Powder for nebuliser solution</td><td>1, 10, 30</td><td><a href="https://drive.google.com/file/d/1cIFHfbRsRyBF_cArql_qMOomwrP0B7-I/view" target="_blank" rel="noopener">SmPC</a> · <a href="https://drive.google.com/file/d/124u5x0rD11S76v3snyIdcDoy3uSL5EQF/view" target="_blank" rel="noopener">PIL</a></td></tr><tr><td>Caspofungin 50 mg</td><td>Powder for concentrate for solution for infusion</td><td>1</td><td><span class="na">On request</span></td></tr><tr><td>Caspofungin 70 mg</td><td>Powder for concentrate for solution for infusion</td><td>1</td><td><span class="na">On request</span></td></tr><tr><td>Omeprazole 40 mg</td><td>Powder for solution for injection/infusion</td><td>5, 10</td><td><span class="na">On request</span></td></tr></tbody></table></div><div class="market" id="m-de" hidden><h3>Germany</h3><table><thead><tr><th>Product</th><th>Pharmaceutical form</th><th>Pack sizes</th><th>Product information</th></tr></thead><tbody><tr><td>Folinsäure SGS Pharma 10 mg/ml</td><td>Injektionslösung</td><td>50 ml</td><td><a href="https://drive.google.com/file/d/1blwZBsPu92ZgOUuKxXRY9-IEjEJyX36F/view" target="_blank" rel="noopener">Fachinformation</a> · <a href="https://drive.google.com/file/d/19foXUak7viSIC6tcIW4hCGRtubFbnW5q/view" target="_blank" rel="noopener">Gebrauchsinformation</a></td></tr><tr><td>Colistimethat-Natrium SGS Pharma 1 Mio. I.E.</td><td>Pulver zur Herstellung einer Lösung für einen Vernebler</td><td>&nbsp;</td><td><a href="https://drive.google.com/file/d/11bUyo3zKaxYZFKfwUJmGKPFyKaBdpuhg/view" target="_blank" rel="noopener">Fachinformation</a></td></tr><tr><td>Colistimethat-Natrium SGS Pharma 1 Mio. I.E.</td><td>Pulver zur Herstellung einer Injektions-/Infusionslösung</td><td>&nbsp;</td><td><a href="https://drive.google.com/file/d/1CpvdWylvRGjRuuJzYnBdWqhQTPCEWZyT/view" target="_blank" rel="noopener">Fachinformation</a></td></tr><tr><td>Colistimethat-Natrium SGS Pharma 2 Mio. I.E.</td><td>Pulver zur Herstellung einer Injektions-/Infusionslösung</td><td>&nbsp;</td><td><a href="https://drive.google.com/file/d/17JVYp97KLxeHIBYQ9wWGelEWX2D3hBVO/view" target="_blank" rel="noopener">Fachinformation</a></td></tr><tr><td>Caspofungin SGS Pharma 50 mg</td><td>Pulver für ein Konzentrat zur Herstellung einer Infusionslösung</td><td>1</td><td><span class="na">On request</span></td></tr><tr><td>Caspofungin SGS Pharma 70 mg</td><td>Pulver für ein Konzentrat zur Herstellung einer Infusionslösung</td><td>1</td><td><span class="na">On request</span></td></tr><tr><td>Pantoprazol SGS Pharma 40 mg</td><td>&nbsp;</td><td>&nbsp;</td><td><span class="na">On request</span></td></tr></tbody></table></div><div class="market" id="m-no" hidden><h3>Norway</h3><table><thead><tr><th>Product</th><th>Pharmaceutical form</th><th>Pack sizes</th><th>Product information</th></tr></thead><tbody><tr><td>Ampicillin SGS Pharma 1 g</td><td>Pulver til injeksjons-/infusjonsvæske, oppløsning</td><td>&nbsp;</td><td><a href="https://drive.google.com/file/d/1ZpMF0j1T_H3oTznaCydWewRyELwU9VNz/view" target="_blank" rel="noopener">SPC</a> · <a href="https://drive.google.com/file/d/1Zqfki_Qdm9nzW-DkL3XyHnJhfGIi-o1d/view" target="_blank" rel="noopener">Pakningsvedlegg</a></td></tr><tr><td>Ampicillin SGS Pharma 2 g</td><td>Pulver til injeksjons-/infusjonsvæske, oppløsning</td><td>&nbsp;</td><td><a href="https://drive.google.com/file/d/1ZpMF0j1T_H3oTznaCydWewRyELwU9VNz/view" target="_blank" rel="noopener">SPC</a> · <a href="https://drive.google.com/file/d/1Zqfki_Qdm9nzW-DkL3XyHnJhfGIi-o1d/view" target="_blank" rel="noopener">Pakningsvedlegg</a></td></tr></tbody></table></div><div class="market" id="m-hu" hidden><h3>Hungary</h3><table><thead><tr><th>Product</th><th>Pharmaceutical form</th><th>Pack sizes</th><th>Product information</th></tr></thead><tbody><tr><td>Ampicillin SGS Pharma 1 g</td><td>Por oldatos injekcióhoz vagy infúzióhoz</td><td>&nbsp;</td><td><span class="na">On request</span></td></tr><tr><td>Ampicillin SGS Pharma 2 g</td><td>Por oldatos injekcióhoz vagy infúzióhoz</td><td>&nbsp;</td><td><span class="na">On request</span></td></tr></tbody></table></div>
-    <p class="small">Product information on this page is intended for healthcare professionals and patients in the countries shown. For documents marked "On request", please contact us at <a href="mailto:sg@sgslab.eu">sg@sgslab.eu</a>. To report a suspected side effect, see <a href="#pv">Contact</a>.</p>
+    <p class="small">Product information on this page is intended for healthcare professionals and patients in the countries shown. For documents marked "On request", please contact us at <a href="mailto:sg@sgslab.eu">sg@sgslab.eu</a>. To report a suspected side effect, see <a href="side-effects.html">Report a side effect</a>.</p>
   </div>
 </section>
 
@@ -165,15 +161,7 @@
       <address><strong>Budapest IV</strong><br>SGS Pharma Magyarország Kft.<br>Berlini utca 47-49<br>1045 Budapest, Hungary</address>
     </div>
 
-    <div class="pv" id="pv">
-      <h3>Report a side effect</h3>
-      <p>Please report suspected adverse events and adverse drug reactions with our products to our pharmacovigilance department. You can also report them to your national medicines authority.</p>
-      <dl>
-        <dt>E-mail</dt><dd><a href="mailto:pv@sgslab.eu">pv@sgslab.eu</a></dd>
-        <dt>Phone</dt><dd><a href="tel:+36705901807">+36 70 590 1807</a> or <a href="tel:+4915112480646">+49 1511 248 0646</a></dd>
-        <dt>Reporting form</dt><dd><a href="https://drive.google.com/file/d/1TdkIgVXAlIKonPJgbAKTOWBB0AAp4B7J/view?usp=drive_link" target="_blank" rel="noopener">CIOMS form</a></dd>
-      </dl>
-    </div>
+    <p class="pvlink"><a href="side-effects.html">Report a side effect &rarr;</a></p>
   </div>
 </section>
 </main>
