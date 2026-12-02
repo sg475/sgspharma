@@ -29,11 +29,11 @@
   .menu{display:none;background:none;border:1px solid var(--line);border-radius:4px;padding:6px 10px;font:inherit;cursor:pointer}
 
   /* intro */
-  .intro{position:relative;overflow:hidden;background:linear-gradient(135deg,#123a57 0%,#1f5f84 100%);padding:88px 0;border-top:0;color:#dbe7ef}
+  .intro{position:relative;overflow:hidden;background:linear-gradient(120deg,#123a57 0%,#1f6c94 55%,#1d8b88 100%);padding:96px 0;border-top:0;color:#dbe7ef}
   .intro .motif{position:absolute;right:-60px;top:50%;transform:translateY(-50%);width:460px;height:460px;opacity:.13;pointer-events:none}
   .intro .wrap{position:relative;display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}
-  .intro h1{font-size:36px;margin-bottom:16px;color:#fff}
-  .intro p{font-size:18px;max-width:580px}
+  .intro h1{font-size:40px;line-height:1.15;margin-bottom:20px;color:#fff;max-width:720px}
+  .intro p{font-size:18.5px;font-weight:500;max-width:680px;color:#eaf2f6}
   .intro .markets{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
   .intro .markets span{font-size:14px;padding:5px 12px;border:1px solid rgba(255,255,255,.35);border-radius:3px;color:#fff}
   .intro .photo img{width:100%;border-radius:4px;display:block;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
@@ -42,6 +42,18 @@
   .figure img{width:100%;border-radius:4px;display:block;margin-bottom:8px}
   h2{position:relative;padding-top:14px}
   h2::before{content:"";position:absolute;top:0;left:0;width:40px;height:3px;background:var(--blue)}
+
+  /* explore cards */
+  .explore{border-top:0;padding:56px 0 64px}
+  .explore h2::before{display:none}
+  .explore h2{padding-top:0}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .card{display:block;text-decoration:none;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff;transition:box-shadow .2s,transform .2s}
+  .card:hover{box-shadow:0 14px 30px -18px rgba(18,58,87,.45);transform:translateY(-2px)}
+  .card .pic{height:170px;position:relative;background:linear-gradient(120deg,#123a57,#1f6c94 60%,#1d8b88);display:flex;align-items:center;justify-content:center}
+  .card .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .card .label{background:linear-gradient(90deg,#1f6c94,#1d8b88);color:#fff;font-weight:600;font-size:17px;padding:12px 18px}
+  .card .text{padding:14px 18px 18px;color:var(--text);font-size:15px}
 
   /* about */
   .cols{display:grid;grid-template-columns:1fr 1fr;gap:48px}
@@ -70,14 +82,19 @@
   .addr strong{color:var(--ink)}
   .pvlink a{font-weight:600}
 
-  footer{background:var(--navy);color:#c4d3de;font-size:14px;padding:26px 0}
-  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
-  footer a{color:#fff;text-decoration:none;margin-left:20px}
-  footer a:first-child{margin-left:0}
-  footer a:hover{text-decoration:underline}
+  footer{background:linear-gradient(120deg,#123a57 0%,#1f6c94 70%,#1d8b88 100%);color:#c9dbe5;font-size:14px;padding:48px 0 22px}
+  .fcols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.2)}
+  .fbrand{color:#fff;font-weight:600;font-size:18px;display:flex;align-items:center;gap:10px;margin-bottom:10px}
+  footer h4{color:#fff;font-size:15px;margin-bottom:10px}
+  footer ul{list-style:none}
+  footer li{margin:6px 0}
+  footer a{color:#e3eef4;text-decoration:none}
+  footer a:hover{color:#fff;text-decoration:underline}
+  .fbottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding-top:18px;font-size:13px;color:#b9cfdb}
 
   @media (max-width:860px){
-    .intro .wrap,.cols,.addr{grid-template-columns:1fr}
+    .intro .wrap,.cols,.addr,.cards,.fcols{grid-template-columns:1fr}
+    .intro h1{font-size:30px}
     .top nav{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;gap:0;padding:8px 24px}
     .top nav.open{display:flex}
     .top nav a{padding:10px 0}
@@ -112,11 +129,21 @@
   <svg class="motif" viewBox="0 0 100 100" fill="none" aria-hidden="true"><path d="M50 4l40 23v46L50 96 10 73V27z" stroke="#fff" stroke-width="1.2"/><path d="M50 22l24.2 14v28L50 78 25.8 64V36z" stroke="#fff" stroke-width="1.2"/><path d="M50 38l10.4 6v12L50 62l-10.4-6V44z" fill="#fff"/><path d="M50 4v18M90 27L74.2 36M90 73L74.2 64M50 96V78M10 73l15.8-9M10 27l15.8 9" stroke="#fff" stroke-width="1.2"/></svg>
   <div class="wrap">
     <div>
-      <h1>SGS Pharma Magyarország Kft.</h1>
-      <p>We are a European pharmaceutical company based in Budapest, with a small, focused portfolio of injectable generic medicines for hospital use. Our products are authorised in the United Kingdom, Germany, Norway and Hungary.</p>
-      <div class="markets"><span>United Kingdom</span><span>Germany</span><span>Norway</span><span>Hungary</span></div>
+      <h1>Reliable injectable medicines for critical care</h1>
+      <p>At SGS Pharma, we develop and supply high-quality generic injectable medicines for hospitals, with a focus on anti-infectives where timely, dependable therapy matters most. From our base in Budapest, we bring together many years of experience in process development, synthesis and fermentation technology, and we work with trusted manufacturing partners to ensure a secure supply to hospitals in the United Kingdom, Germany, Norway and Hungary.</p>
     </div>
     <div class="photo"><img src="lab.jpg" alt="SGS Pharma laboratory in Budapest" onerror="this.closest('.intro').classList.add('nophoto');this.parentNode.remove()"></div>
+  </div>
+</section>
+
+<section class="explore">
+  <div class="wrap">
+    <h2>Find out more</h2>
+    <div class="cards">
+      <a class="card" href="#about"><div class="pic"><svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.3" opacity=".9" aria-hidden="true"><path d="M3 21h18M5 21V8l7-4 7 4v13M9 21v-5h6v5M9 11h.01M15 11h.01"/></svg><img src="card-about.jpg" alt="" onerror="this.remove()"></div><div class="label">Who we are</div><div class="text">Learn more about SGS Pharma.</div></a>
+      <a class="card" href="#products"><div class="pic"><svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.3" opacity=".9" aria-hidden="true"><path d="M9 2h6M10 2v3M14 2v3M8 5h8v3H8zM8 8h8v12a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2z"/><path d="M8 14h8"/></svg><img src="card-products.jpg" alt="" onerror="this.remove()"></div><div class="label">Our products</div><div class="text">Authorised products and product information by country.</div></a>
+      <a class="card" href="#contact"><div class="pic"><svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.3" opacity=".9" aria-hidden="true"><path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6"/></svg><img src="card-contact.jpg" alt="" onerror="this.remove()"></div><div class="label">Contact us</div><div class="text">Addresses, phone numbers and side-effect reporting.</div></a>
+    </div>
   </div>
 </section>
 
@@ -179,8 +206,21 @@
 
 <footer>
   <div class="wrap">
-    <div>© <span id="yr">2026</span> SGS Pharma Magyarország Kft.</div>
-    <div><a href="privacy.html">Privacy notice</a><a href="https://atomicectd.com/" target="_blank" rel="noopener">Atomic.eCTD</a></div>
+    <div class="fcols">
+      <div>
+        <div class="fbrand"><svg width="26" height="26" viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M20 3l14.7 8.5v17L20 37 5.3 28.5v-17L20 3z" stroke="#fff" stroke-width="2.4"/><path d="M20 12l6.9 4v8L20 28l-6.9-4v-8z" fill="#fff"/></svg>SGS Pharma</div>
+        <p>SGS Pharma Magyarország Kft.<br>Honvéd utca 8, 1. em. 2<br>1054 Budapest, Hungary</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul><li><a href="index.html#about">About us</a></li><li><a href="index.html#products">Products</a></li><li><a href="index.html#quality">Quality</a></li><li><a href="https://atomicectd.com/" target="_blank" rel="noopener">Atomic.eCTD</a></li></ul>
+      </div>
+      <div>
+        <h4>Get in touch</h4>
+        <ul><li><a href="index.html#contact">Contact</a></li><li><a href="side-effects.html">Report a side effect</a></li><li><a href="privacy.html">Privacy notice</a></li></ul>
+      </div>
+    </div>
+    <div class="fbottom"><div>© <span id="yr">2026</span> SGS Pharma Magyarország Kft. All rights reserved.</div><div>This website is intended for an audience in the European Union and the United Kingdom.</div></div>
   </div>
 </footer>
 
