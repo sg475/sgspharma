@@ -147,20 +147,6 @@
   .soft-card p{color:var(--ink-2)}
   .soft-card .right{display:flex;justify-content:flex-end}
 
-  /* ---------- Safety ---------- */
-  .safety{background:var(--warn-soft);border-top:1px solid #f1cfc2;border-bottom:1px solid #f1cfc2;padding:80px 0}
-  .safety .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:60px;align-items:center}
-  .safety .eyebrow{color:var(--warn)}
-  .safety h2 em{color:var(--warn)}
-  .safety-box{background:#fff;border-radius:18px;padding:32px;border:1px solid #f1cfc2;display:grid;gap:18px}
-  .s-row{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:baseline;padding-bottom:16px;border-bottom:1px solid #f6e0d7}
-  .s-row:last-of-type{border-bottom:0;padding-bottom:0}
-  .s-row .k{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-  .s-row a{font-size:18px;text-decoration:none;color:var(--ink);font-weight:500}
-  .s-row a:hover{color:var(--warn)}
-  .btn-warn{background:var(--warn);color:#fff;justify-self:start;margin-top:6px}
-  .btn-warn:hover{background:#9a4126;transform:translateY(-1px)}
-
   /* ---------- Responsibility ---------- */
   .resp{text-align:center}
   .resp blockquote{font-family:var(--serif);font-weight:300;font-size:clamp(26px,3.3vw,40px);line-height:1.25;max-width:900px;margin:20px auto 0;letter-spacing:-.01em}
@@ -183,6 +169,16 @@
   .c-phones a{color:#e2ecf1;text-decoration:none}
   .c-phones a:hover{color:#7fd3cf}
 
+  .pv{margin-top:70px;padding-top:44px;border-top:1px solid rgba(255,255,255,.12);display:grid;grid-template-columns:1fr 1.4fr;gap:70px;align-items:start}
+  .pv h3{font-size:28px;color:#fff;margin:12px 0 12px}
+  .pv p{color:#a9bdc8;font-size:15px}
+  .pv-links{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .pv-links a{display:block;border:1px solid rgba(242,169,143,.28);border-radius:var(--radius);padding:18px 20px;text-decoration:none;color:#fff;font-size:17px;transition:border-color .2s,background .2s}
+  .pv-links a:hover{border-color:#f2a98f;background:rgba(242,169,143,.08)}
+  .pv-links span{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#f2a98f;margin-bottom:6px}
+  .pv-links .pv-form{background:var(--warn);border-color:var(--warn)}
+  .pv-links .pv-form span{color:#fde3d9}
+  .pv-links .pv-form:hover{background:#9a4126}
   footer{background:#08161f;color:#7d929e;font-size:13.5px;padding:34px 0}
   footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   footer a{color:#a9bdc8;text-decoration:none}
@@ -196,7 +192,7 @@
 
   /* ---------- Responsive ---------- */
   @media (max-width:980px){
-    .hero .wrap,.about-grid,.qc-grid,.safety .wrap,.contact-grid,.soft-card{grid-template-columns:1fr}
+    .hero .wrap,.about-grid,.qc-grid,.contact-grid,.pv,.soft-card{grid-template-columns:1fr}
     .hero-art{max-width:460px;margin:0 auto;width:100%}
     .sites{grid-template-columns:1fr}
     .soft-card .right{justify-content:flex-start}
@@ -211,7 +207,7 @@
     .stats{grid-template-columns:repeat(2,1fr);row-gap:30px}
     .pillars{grid-template-columns:1fr}
     .products{grid-template-columns:1fr}
-    .s-row{grid-template-columns:1fr;gap:4px}
+    .pv-links{grid-template-columns:1fr}
     .qc-panel,.soft-card{padding:30px}
     .c-mail{font-size:22px}
     .hc-1{left:0}.hc-2{right:0}
@@ -238,7 +234,6 @@
       <li><a href="#about">About</a></li>
       <li><a href="#portfolio">Products</a></li>
       <li><a href="#quality">Quality Control</a></li>
-      <li><a href="#safety">Drug Safety</a></li>
       <li><a href="#contact" class="btn btn-primary btn-sm" style="color:#fff">Contact us</a></li>
     </ul>
   </div>
@@ -266,7 +261,7 @@
       <div class="hero-ctas">
         <a href="#portfolio" class="btn btn-primary">Explore our portfolio
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-        <a href="#safety" class="btn btn-ghost">Report a side effect</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
       </div>
       <div class="stats">
         <div class="stat"><b>8</b><span>Active substances</span></div>
@@ -387,7 +382,7 @@
       <input type="search" id="q" placeholder="Search by substance or strength…" aria-label="Search products">
     </div>
     <div class="products" id="products" aria-live="polite"></div>
-    <p class="pf-note">The information on this page is intended for healthcare professionals and patients in the markets indicated. Always read the package leaflet. To report a suspected side effect, see <a href="#safety">Drug Safety</a>.</p>
+    <p class="pf-note">The information on this page is intended for healthcare professionals and patients in the markets indicated. Always read the package leaflet. To report a suspected side effect, see <a href="#safety">Contact → Report a side effect</a>.</p>
   </div>
 </section>
 
@@ -433,26 +428,6 @@
   </div>
 </div>
 
-<!-- ================= SAFETY ================= -->
-<section id="safety" class="safety">
-  <div class="wrap">
-    <div class="reveal">
-      <div class="eyebrow">Pharmacovigilance</div>
-      <h2>Report a <em>side effect</em>.</h2>
-      <p class="lead">If you experience an adverse event or adverse drug reaction associated with one of our products, please let us know. Every report helps keep our medicines safe.</p>
-      <p class="lead" style="margin-top:14px;font-size:15.5px">You can also report side effects directly to your national medicines authority.</p>
-    </div>
-    <div class="safety-box reveal">
-      <div class="s-row"><span class="k">E-mail</span><a href="mailto:pv@sgslab.eu?subject=Adverse%20event%20report">pv@sgslab.eu</a></div>
-      <div class="s-row"><span class="k">Phone (HU)</span><a href="tel:+36705901807">+36 70 590 1807</a></div>
-      <div class="s-row"><span class="k">Phone (DE)</span><a href="tel:+4915112480646">+49 1511 248 0646</a></div>
-      <a class="btn btn-warn" href="https://drive.google.com/file/d/1TdkIgVXAlIKonPJgbAKTOWBB0AAp4B7J/view?usp=drive_link" target="_blank" rel="noopener">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M9 14h6M9 17h4"/></svg>
-        Open the CIOMS reporting form</a>
-    </div>
-  </div>
-</section>
-
 <!-- ================= RESPONSIBILITY ================= -->
 <section class="resp">
   <div class="wrap reveal">
@@ -478,6 +453,19 @@
       <div class="site"><div class="k">Budapest IV</div><address>SGS Pharma Magyarország Kft.<br>Berlini utca 47–49<br>1045 Budapest<br>Hungary</address></div>
     </div>
   </div>
+  <div class="wrap pv reveal" id="safety">
+    <div class="pv-head">
+      <div class="eyebrow" style="color:#f2a98f">Report a side effect</div>
+      <h3>Adverse events &amp; adverse drug reactions</h3>
+      <p>If you experience a side effect associated with one of our products, please let us know. You can also report directly to your national medicines authority.</p>
+    </div>
+    <div class="pv-links">
+      <a href="mailto:pv@sgslab.eu?subject=Adverse%20event%20report"><span>E-mail</span>pv@sgslab.eu</a>
+      <a href="tel:+36705901807"><span>Phone (HU)</span>+36 70 590 1807</a>
+      <a href="tel:+4915112480646"><span>Phone (DE)</span>+49 1511 248 0646</a>
+      <a href="https://drive.google.com/file/d/1TdkIgVXAlIKonPJgbAKTOWBB0AAp4B7J/view?usp=drive_link" target="_blank" rel="noopener" class="pv-form"><span>Reporting form</span>Open CIOMS form &#8599;</a>
+    </div>
+  </div>
 </section>
 
 </main>
@@ -485,7 +473,7 @@
 <footer>
   <div class="wrap">
     <div>© <span id="yr">2026</span> SGS Pharma Magyarország Kft. All rights reserved.</div>
-    <nav><a href="#portfolio">Products</a><a href="#quality">Quality Control</a><a href="#safety">Report a side effect</a><a href="#contact">Contact</a></nav>
+    <nav><a href="#portfolio">Products</a><a href="#quality">Quality Control</a><a href="#contact">Contact</a></nav>
   </div>
 </footer>
 
